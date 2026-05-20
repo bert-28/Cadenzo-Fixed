@@ -1,0 +1,114 @@
+.dashboard-layout {
+    display: flex;
+    gap: 2rem;
+    margin-top: 1rem;
+}
+
+.profile-sidebar {
+    flex: 1;
+    background: #fff;
+    padding: 2rem;
+    border-radius: 6px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    height: fit-content;
+}
+
+.crud-form-card h2 {
+    color: var(--primary-color);
+    font-size: 1.25rem;
+}
+
+.user-avatar-zone {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.user-avatar-zone img {
+    border-radius: 50%;
+    margin-bottom: 1rem;
+    border: 3px solid var(--primary-color);
+}
+
+.role-tag {
+    background: #e1f5fe;
+    color: #0288d1;
+    padding: 0.2rem 0.6rem;
+    font-size: 0.8rem;
+    border-radius: 12px;
+    display: inline-block;
+    font-weight: bold;
+    margin-top: 0.3rem;
+}
+
+.user-meta-info p {
+    font-size: 0.9rem;
+    margin-top: 0.8rem;
+    color: #555;
+}
+
+.profile-main-activity {
+    flex: 3;
+    background: #fff;
+    padding: 2rem;
+    border-radius: 6px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.profile-main-activity h2 {
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+    font-size: 1.4rem;
+}
+
+/* ==========================================================================
+   UNIFORM ADMIN/USER DASHBOARD DATA TABLES
+   ========================================================================== */
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 0.95rem;
+}
+
+.data-table th {
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    padding: 0.8rem;
+    font-weight: 600;
+}
+
+.data-table td {
+    padding: 0.8rem;
+    border-bottom: 1px solid #eee;
+    color: #333;
+}
+
+.data-table tr:hover {
+    background-color: #fafafa;
+}
+
+.status-badge {
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+.status-badge.complete { background-color: #d4edda; color: #155724; }
+
+/* Dashboard Action Controls */
+.action-crud-btn {
+    text-decoration: none;
+    padding: 0.3rem 0.6rem;
+    font-size: 0.8rem;
+    border-radius: 4px;
+    font-weight: bold;
+    margin-right: 0.3rem;
+}
+.action-crud-btn.edit { background: #ffeaa7; color: #d63031; }
+.action-crud-btn.delete { background: #ffcbdf; color: #c0392b; }
+.action-crud-btn:hover { opacity: 0.8; }
+
+@media (max-width: 900px) {
+    .dashboard-layout { flex-direction: column; }
+    .data-table { display: block; overflow-x: auto; }
+}
